@@ -1,0 +1,66 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    /* background-color: #FFFFFF; */
+}
+
+    
+.wischool{
+    width: 132px;
+height: 41px;
+/* top: 29px; */
+/* left: 100px; */
+font-family: Source Sans Pro;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 40px;
+   }
+   .navbar-list{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 48px;
+cursor: pointer;
+/* letter-spacing: -2%; */
+text-align: center;
+/* vertical-align: middle; */
+
+   }
+.button{
+    margin-left: 20px;
+    width: 189;
+height: 44;
+/* top: 28px; */
+left: 1154px;
+/* angle: 0 deg; */
+/* opacity: 1; */
+
+}
+#login{
+    border: none;
+    color: #09B451;
+    width: 75px;
+    height: 31px;
+    background: none;
+    size: 16px;
+    font-weight: 600;
+    /* font-style: semibold; */
+}
+#register{
+    width: 104px;
+    height: 44px;
+    border-radius: 5px;
+    background-color: #09B451;
+    color: white;
+    font-weight: 600;
+    border: #09B451;
+}
+.responsive-icon{
+    display: hide;
+}
+@media screen and (min-width: 900px) {
+  .responsive-icon{
+    position: block;
+}
+}
